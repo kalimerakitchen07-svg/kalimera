@@ -1,3 +1,4 @@
+import { existsSync } from 'fs';
 import { createServer } from 'http';
 import { readFile } from 'fs/promises';
 import { extname, join, resolve } from 'path';
@@ -20,9 +21,11 @@ const MIME = {
 createServer(async (req, res) => {
   let path = req.url.split('?')[0];
   if (path === '/') path = '/index.html';
-  const filePath = join(ROOT, path);
+  let filePath = join(ROOT, path);
   if (!filePath.startsWith(ROOT)) { res.writeHead(403); res.end('Forbidden'); return; }
   try {
+    // Vercel'deki gibi uzantısız adresler: /menus -> menus.html, /en -> en/index.html
+    if (!extname(filePath)) filePath = existsSync(filePath + '.html') ? filePath + '.html' : join(filePath, 'index.html');
     const data = await readFile(filePath);
     const ext = extname(filePath).toLowerCase();
     res.writeHead(200, { 'Content-Type': MIME[ext] || 'application/octet-stream' });

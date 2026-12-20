@@ -1,0 +1,1 @@
+module.exports = {theme:{extend:{colors:{forest:'#15342B',forest2:'#1B4133',deep:'#0F2236',cream:'#F2EBDA',sun:'#D9923B',terra:'#C5582B',sage:'#7FA07A'},fontFamily:{display:['"Cormorant Garamond"','serif'],body:['Inter','sans-serif']}}}};

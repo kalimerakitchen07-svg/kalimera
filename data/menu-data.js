@@ -62,7 +62,7 @@ window.KALIMERA_DATA = {
     {
       "id": "M008",
       "kategori": "Et",
-      "ad": "Tavuk Pizola",
+      "ad": "Tavuk Pirzola",
       "birim": "kg",
       "fiyat": 200,
       "kcal": 180
@@ -983,7 +983,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Ягнятина под фирменным соусом (Kuzu But)",
           "desc": "Yavaş fırında pişirilen kuzu but, öz suyuna batan körpe patatesler ve közlenmiş mantarla buluşuyor.",
           "desc_en": "Slow-roasted lamb leg in our special sauce, served with baby potatoes and oven-baked mushrooms.",
-          "desc_ru": "Молодая баранина в фирменном соусе, с молодым картофелем и запечёнными грибами."
+          "desc_ru": "Молодая баранина в фирменном соусе, с молодым картофелем и запечёнными грибами.",
+          "al": [
+            "<b>İçerir:</b> süt, sülfit. <b>Olabilir:</b> yumurta, balık. <b>Alkol:</b> kırmızı şarap.",
+            "<b>Contains:</b> milk, sulphites. <b>May contain:</b> egg, fish. <b>Alcohol:</b> red wine.",
+            "<b>Содержит:</b> молоко, сульфиты. <b>Возможно:</b> яйцо, рыба. <b>Алкоголь:</b> красное вино."
+          ]
         },
         {
           "ad": "İç Pilav",
@@ -1051,7 +1056,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Плов «Ич Пилав»",
           "desc": "Tereyağında kavrulan bademler, taze otlar ve ılık baharatlarla kabarık pişirilmiş geleneksel pilav.",
           "desc_en": "Traditional rice pilaf with almonds, fresh herbs and warming spices.",
-          "desc_ru": "Традиционный плов с миндалём, свежими травами и пряностями."
+          "desc_ru": "Традиционный плов с миндалём, свежими травами и пряностями.",
+          "al": [
+            "<b>İçerir:</b> süt, sert kabuklu yemiş (badem). <b>Olabilir:</b> gluten, yumurta, soya, kereviz, sülfit.",
+            "<b>Contains:</b> milk, tree nuts (almonds). <b>May contain:</b> gluten, egg, soya, celery, sulphites.",
+            "<b>Содержит:</b> молоко, орехи (миндаль). <b>Возможно:</b> глютен, яйцо, соя, сельдерей, сульфиты."
+          ]
         },
         {
           "ad": "Humuslu Karnabahar",
@@ -1109,7 +1119,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Цветная капуста с хумусом",
           "desc": "Marine edilip fırında altın rengine kavrulan karnabahar, kadifemsi humus ve taze otlarla servis edilir.",
           "desc_en": "Oven-roasted marinated cauliflower served with hummus and fresh herbs.",
-          "desc_ru": "Запечённая маринованная цветная капуста с хумусом и свежими травами."
+          "desc_ru": "Запечённая маринованная цветная капуста с хумусом и свежими травами.",
+          "al": [
+            "<b>İçerir:</b> susam. <b>Olabilir:</b> yer fıstığı, süt, sert kabuklu yemiş.",
+            "<b>Contains:</b> sesame. <b>May contain:</b> peanut, milk, tree nuts.",
+            "<b>Содержит:</b> кунжут. <b>Возможно:</b> арахис, молоко, орехи."
+          ]
         },
         {
           "ad": "Pembe Domates Sarımsaklı Semizotu",
@@ -1152,7 +1167,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Портулак с розовым томатом и чесноком",
           "desc": "Sabah pazarından gelen semizotu; olgun pembe domates ve çiğ sarımsağın keskin ferahlığıyla mevsimi taşır.",
           "desc_en": "Fresh purslane greens, pink tomato and garlic — a bright seasonal meze.",
-          "desc_ru": "Свежий портулак, розовый помидор и чеснок — яркая сезонная закуска."
+          "desc_ru": "Свежий портулак, розовый помидор и чеснок — яркая сезонная закуска.",
+          "al": [
+            "Tarifinde 14 alerjenden hiçbiri yok.",
+            "None of the 14 allergens in the recipe.",
+            "В рецепте нет ни одного из 14 аллергенов."
+          ]
         },
         {
           "ad": "Yoğurtlu Fırın Sarımsak",
@@ -1190,7 +1210,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Запечённый чеснок с йогуртом",
           "desc": "Fırında saatler boyu yumuşayan sarımsak başları, soğuk yoğurt ve ince dökülen zeytinyağıyla ipeksi bir meze.",
           "desc_en": "Softened oven-roasted garlic heads, plain yoghurt and olive oil.",
-          "desc_ru": "Запечённые до мягкости головки чеснока, натуральный йогурт и оливковое масло."
+          "desc_ru": "Запечённые до мягкости головки чеснока, натуральный йогурт и оливковое масло.",
+          "al": [
+            "<b>İçerir:</b> süt.",
+            "<b>Contains:</b> milk.",
+            "<b>Содержит:</b> молоко."
+          ]
         },
         {
           "ad": "Zeytinyağlı Yeşil Elmalı Taze Fasulye",
@@ -1238,7 +1263,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Стручковая фасоль с зелёным яблоком",
           "desc": "Kalkan zeytinyağında kısık ateşte pişen taze fasulye, yeşil elmanın hafif ekşisiyle dengelenir.",
           "desc_en": "Fresh green beans braised in olive oil with green apple slices.",
-          "desc_ru": "Свежая стручковая фасоль, тушёная в оливковом масле, с дольками зелёного яблока."
+          "desc_ru": "Свежая стручковая фасоль, тушёная в оливковом масле, с дольками зелёного яблока.",
+          "al": [
+            "Tarifinde 14 alerjenden hiçbiri yok.",
+            "None of the 14 allergens in the recipe.",
+            "В рецепте нет ни одного из 14 аллергенов."
+          ]
         },
         {
           "ad": "Tulum Peynirli Karpuz Roka Salatası",
@@ -1291,7 +1321,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Салат с арбузом, рукколой и сыром тулум",
           "desc": "Soğuk karpuzun tatlılığı, ufalanmış tulum peynirine ve taze rokaya limonlu vinaigretle bağlanır.",
           "desc_en": "Fresh watermelon, rocket and tulum cheese with a citrus vinaigrette.",
-          "desc_ru": "Свежий арбуз, руккола и сыр «тулум» под лимонной заправкой."
+          "desc_ru": "Свежий арбуз, руккола и сыр «тулум» под лимонной заправкой.",
+          "al": [
+            "<b>İçerir:</b> süt. <b>Olabilir:</b> hardal, sülfit.",
+            "<b>Contains:</b> milk. <b>May contain:</b> mustard, sulphites.",
+            "<b>Содержит:</b> молоко. <b>Возможно:</b> горчица, сульфиты."
+          ]
         },
         {
           "ad": "Dondurmalı Fırın Şeftali Tatlısı",
@@ -1329,7 +1364,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Запечённый персик с мороженым",
           "desc": "Fırında karamelize olan şeftali dilimleri, vanilyalı dondurmanın serinliği ve hafif şurupla taçlanır.",
           "desc_en": "Oven-caramelised peach, vanilla ice cream and a light syrup.",
-          "desc_ru": "Карамелизованный в духовке персик, ванильное мороженое и лёгкий сироп."
+          "desc_ru": "Карамелизованный в духовке персик, ванильное мороженое и лёгкий сироп.",
+          "al": [
+            "<b>İçerir:</b> süt. <b>Olabilir:</b> gluten, yumurta, yer fıstığı, soya, sert kabuklu yemiş.",
+            "<b>Contains:</b> milk. <b>May contain:</b> gluten, egg, peanut, soya, tree nuts.",
+            "<b>Содержит:</b> молоко. <b>Возможно:</b> глютен, яйцо, арахис, соя, орехи."
+          ]
         }
       ]
     },
@@ -1400,7 +1440,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Средиземноморский сибас (Levrek)",
           "desc": "Sabah teknelerinden levrek fileto Kalkan zeytinyağında pişirilir, dilimlenmiş zeytin ve kiraz domatesle servis edilir.",
           "desc_en": "Sea bass fillet in our special sauce, served with sliced olives and cherry tomatoes.",
-          "desc_ru": "Филе сибаса под фирменным соусом, с маслинами и томатами черри."
+          "desc_ru": "Филе сибаса под фирменным соусом, с маслинами и томатами черри.",
+          "al": [
+            "<b>İçerir:</b> balık, sülfit. <b>Olabilir:</b> yumurta, süt. <b>Alkol:</b> beyaz şarap.",
+            "<b>Contains:</b> fish, sulphites. <b>May contain:</b> egg, milk. <b>Alcohol:</b> white wine.",
+            "<b>Содержит:</b> рыба, сульфиты. <b>Возможно:</b> яйцо, молоко. <b>Алкоголь:</b> белое вино."
+          ]
         },
         {
           "ad": "Hünkar Beğendi",
@@ -1478,7 +1523,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Хюнкяр Беенди (Hünkar Beğendi)",
           "desc": "Yavaş pişen dana sote, közlenmiş patlıcandan yapılma kadifemsi beğendi üzerinde domates sosuyla buluşur.",
           "desc_en": "Slow-braised beef in tomato sauce served on smoked eggplant purée — a traditional Ottoman recipe.",
-          "desc_ru": "Тушёная говядина в томатном соусе на пюре из запечённого баклажана — османский классик."
+          "desc_ru": "Тушёная говядина в томатном соусе на пюре из запечённого баклажана — османский классик.",
+          "al": [
+            "<b>İçerir:</b> gluten (buğday), süt.",
+            "<b>Contains:</b> gluten (wheat), milk.",
+            "<b>Содержит:</b> глютен (пшеница), молоко."
+          ]
         },
         {
           "ad": "Adaçaylı Fırın Sebzeler",
@@ -1541,7 +1591,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Овощи с шалфеем из духовки",
           "desc": "Taze adaçayıyla marine edilmiş mevsim sebzeleri fırında yavaşça karamelize olur; kenarları altın rengi, içi özlü.",
           "desc_en": "Seasonal vegetables marinated with fresh sage and caramelised in the oven.",
-          "desc_ru": "Сезонные овощи, маринованные со свежим шалфеем и карамелизованные в духовке."
+          "desc_ru": "Сезонные овощи, маринованные со свежим шалфеем и карамелизованные в духовке.",
+          "al": [
+            "Tarifinde 14 alerjenden hiçbiri yok.",
+            "None of the 14 allergens in the recipe.",
+            "В рецепте нет ни одного из 14 аллергенов."
+          ]
         },
         {
           "ad": "Saganaki (Deniz Mahsulleri)",
@@ -1594,7 +1649,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Саганаки (морепродукты)",
           "desc": "Taze karides, kalamar ve midye fırında domates sosunda pişirilir, üzeri erimiş peynirle kapanarak sıcak servis edilir.",
           "desc_en": "Prawns, calamari and mussels in tomato sauce with melted cheese.",
-          "desc_ru": "Креветки, кальмары и мидии в томатном соусе с расплавленным сыром."
+          "desc_ru": "Креветки, кальмары и мидии в томатном соусе с расплавленным сыром.",
+          "al": [
+            "<b>İçerir:</b> kabuklu deniz ürünü, süt, yumuşakça. <b>Olabilir:</b> sülfit.",
+            "<b>Contains:</b> crustaceans, milk, molluscs. <b>May contain:</b> sulphites.",
+            "<b>Содержит:</b> ракообразные, молоко, моллюски. <b>Возможно:</b> сульфиты."
+          ]
         },
         {
           "ad": "Humuslu Karnabahar",
@@ -1645,9 +1705,14 @@ window.KALIMERA_DATA = {
           "ad_tr": "Humuslu Karnabahar",
           "ad_en": "Hummus-Glazed Cauliflower",
           "ad_ru": "Цветная капуста с хумусом",
-          "desc": "Kalkan zeytinyağıyla marine edilmiş karnabahar fırında kızartılır, kremalı humus ve taze otlarla sofralanır.",
+          "desc": "Kalkan zeytinyağıyla marine edilmiş karnabahar fırında kızartılır, kremsi humus ve taze otlarla sofralanır.",
           "desc_en": "Marinated oven-roasted cauliflower with hummus and fresh herbs.",
-          "desc_ru": "Маринованная запечённая цветная капуста с хумусом и свежими травами."
+          "desc_ru": "Маринованная запечённая цветная капуста с хумусом и свежими травами.",
+          "al": [
+            "<b>İçerir:</b> susam. <b>Olabilir:</b> yer fıstığı, süt, sert kabuklu yemiş.",
+            "<b>Contains:</b> sesame. <b>May contain:</b> peanut, milk, tree nuts.",
+            "<b>Содержит:</b> кунжут. <b>Возможно:</b> арахис, молоко, орехи."
+          ]
         },
         {
           "ad": "Zeytinyağlı Fırın Dolma Biber",
@@ -1695,7 +1760,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Фаршированный перец в оливковом масле",
           "desc": "Pirinç dolgulu biberler Kalkan zeytinyağıyla fırında yavaşça pişirilir; her lokmada Akdeniz'in sıcaklığı hissedilir.",
           "desc_en": "Bell peppers stuffed with rice filling and baked in olive oil.",
-          "desc_ru": "Сладкий перец с рисовой начинкой, запечённый в оливковом масле."
+          "desc_ru": "Сладкий перец с рисовой начинкой, запечённый в оливковом масле.",
+          "al": [
+            "Tarifinde 14 alerjenden hiçbiri yok.",
+            "None of the 14 allergens in the recipe.",
+            "В рецепте нет ни одного из 14 аллергенов."
+          ]
         },
         {
           "ad": "Peynirli Çıtır Mücver + Füme Somon",
@@ -1748,7 +1818,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Мюджвер с сыром и копчёным лососем",
           "desc": "Peynir ve taze otlarla yoğrulmuş kabak mücver çıtır kızartılır, ipek dokusuyla füme somon dilimleriyle dengelenir.",
           "desc_en": "Crispy zucchini fritters with cheese and fresh herbs, served with smoked salmon.",
-          "desc_ru": "Хрустящие оладьи из кабачка с сыром и травами, поданные с копчёным лососем."
+          "desc_ru": "Хрустящие оладьи из кабачка с сыром и травами, поданные с копчёным лососем.",
+          "al": [
+            "<b>İçerir:</b> gluten (buğday), yumurta, balık, süt.",
+            "<b>Contains:</b> gluten (wheat), egg, fish, milk.",
+            "<b>Содержит:</b> глютен (пшеница), яйцо, рыба, молоко."
+          ]
         },
         {
           "ad": "Aşk Mezesi",
@@ -1783,10 +1858,15 @@ window.KALIMERA_DATA = {
           ],
           "ad_tr": "Aşk Mezesi",
           "ad_en": "Aşk Mezesi (Love Meze)",
-          "ad_ru": "«Меза любви» (Aşk Mezesi)",
+          "ad_ru": "«Мезе любви» (Aşk Mezesi)",
           "desc": "El ile dilimlenen çıtır yeşil elma, taze çilekli yoğurt sosunun tatlı-ekşi sarmalıyla damakta ferahlık bırakır.",
           "desc_en": "Green apple slices topped with strawberry-yoghurt sauce — a signature surprise.",
-          "desc_ru": "Ломтики зелёного яблока под клубнично-йогуртовым соусом — фирменное удивление."
+          "desc_ru": "Ломтики зелёного яблока под клубнично-йогуртовым соусом — фирменное удивление.",
+          "al": [
+            "<b>İçerir:</b> süt.",
+            "<b>Contains:</b> milk.",
+            "<b>Содержит:</b> молоко."
+          ]
         },
         {
           "ad": "Izgara Sebzeler",
@@ -1834,7 +1914,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Овощи на гриле",
           "desc": "Kömür ateşinde közlenen kabak, havuç, kırmızı biber ve mor lahana duman kokusu ve çıtır dokusuyla masaya taşınır.",
           "desc_en": "Specially marinated zucchini, carrot, red pepper and red cabbage, char-grilled.",
-          "desc_ru": "Маринованные цукини, морковь, красный перец и краснокочанная капуста на углях."
+          "desc_ru": "Маринованные цукини, морковь, красный перец и краснокочанная капуста на углях.",
+          "al": [
+            "Tarifinde 14 alerjenden hiçbiri yok.",
+            "None of the 14 allergens in the recipe.",
+            "В рецепте нет ни одного из 14 аллергенов."
+          ]
         },
         {
           "ad": "Mevsim Yeşillikleri Salatası",
@@ -1877,7 +1962,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Салат из сезонной зелени",
           "desc": "Taze mevsim yeşillikleri balkabağı çekirdeği ve kırmızı meyvelerle Kalkan zeytinyağında hafifçe tatlandırılır.",
           "desc_en": "Fresh seasonal greens with pumpkin seeds and red berries.",
-          "desc_ru": "Свежая сезонная зелень с тыквенными семечками и красными ягодами."
+          "desc_ru": "Свежая сезонная зелень с тыквенными семечками и красными ягодами.",
+          "al": [
+            "<b>İçerir:</b> sülfit. <b>Olabilir:</b> yer fıstığı, sert kabuklu yemiş, kereviz, hardal, susam.",
+            "<b>Contains:</b> sulphites. <b>May contain:</b> peanut, tree nuts, celery, mustard, sesame.",
+            "<b>Содержит:</b> сульфиты. <b>Возможно:</b> арахис, орехи, сельдерей, горчица, кунжут."
+          ]
         },
         {
           "ad": "İncir Çiçeği Tatlısı",
@@ -1920,7 +2010,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Десерт «Инжирный цвет»",
           "desc": "Fırında yavaşça hazırlanan incir çiçeği tatlısı kadifemsi Baileys kreması ve çıtır badem krokanla zarif bir final sunar.",
           "desc_en": "Signature fig-blossom dessert with Baileys cream and almond brittle.",
-          "desc_ru": "Фирменный десерт с кремом Baileys и миндальной крокантной крошкой."
+          "desc_ru": "Фирменный десерт с кремом Baileys и миндальной крокантной крошкой.",
+          "al": [
+            "<b>İçerir:</b> süt, sert kabuklu yemiş (badem). <b>Olabilir:</b> sülfit. <b>Alkol:</b> Baileys likörü.",
+            "<b>Contains:</b> milk, tree nuts (almonds). <b>May contain:</b> sulphites. <b>Alcohol:</b> Baileys liqueur.",
+            "<b>Содержит:</b> молоко, орехи (миндаль). <b>Возможно:</b> сульфиты. <b>Алкоголь:</b> ликёр Baileys."
+          ]
         }
       ]
     },
@@ -1931,7 +2026,7 @@ window.KALIMERA_DATA = {
       "kcal_total": 3457,
       "dishes": [
         {
-          "ad": "Özel Marineli Tavuk Pizola",
+          "ad": "Özel Marineli Tavuk Pirzola",
           "bolum": "Izgara",
           "kcal": 424,
           "items": [
@@ -1971,12 +2066,17 @@ window.KALIMERA_DATA = {
               "unit": "g"
             }
           ],
-          "ad_tr": "Özel Marineli Tavuk Pizola",
-          "ad_en": "Marinated Chicken Pizola",
-          "ad_ru": "Куриная пизола в маринаде",
-          "desc": "Mangalda yavaş pişirilen tavuk pizola, özel Akdeniz baharatları ve sarımsaklı marinenin aromasını duman içinde taşır.",
-          "desc_en": "Chicken pizola marinated in our signature spices, perfectly char-grilled.",
-          "desc_ru": "Куриная пизола в фирменном маринаде, идеально приготовленная на углях."
+          "ad_tr": "Özel Marineli Tavuk Pirzola",
+          "ad_en": "Marinated Chicken Chops (Pirzola)",
+          "ad_ru": "Куриная пирзола в маринаде",
+          "desc": "Mangalda yavaş pişirilen tavuk pirzola, özel Akdeniz baharatları ve sarımsaklı marinenin aromasını duman içinde taşır.",
+          "desc_en": "Chicken chops marinated in our signature spices, perfectly char-grilled.",
+          "desc_ru": "Куриная пирзола в фирменном маринаде, идеально приготовленная на углях.",
+          "al": [
+            "<b>Olabilir:</b> gluten, yumurta, soya, kereviz, hardal.",
+            "<b>May contain:</b> gluten, egg, soya, celery, mustard.",
+            "<b>Возможно:</b> глютен, яйцо, соя, сельдерей, горчица."
+          ]
         },
         {
           "ad": "Kuzu Şiş",
@@ -2029,7 +2129,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Шашлык из ягнятины (Kuzu Şiş)",
           "desc": "Kömür ateşinde közlenen kuzu şiş, kekik ve sarımsaklı marine ile dışı çıtır, içi pembe ve sulu bir lezzet sunar.",
           "desc_en": "Fresh lamb skewers grilled with Mediterranean herbs and garlic marinade.",
-          "desc_ru": "Свежая баранина на шампурах со средиземноморскими травами и чесночным маринадом."
+          "desc_ru": "Свежая баранина на шампурах со средиземноморскими травами и чесночным маринадом.",
+          "al": [
+            "<b>Olabilir:</b> gluten, yumurta, soya, kereviz, hardal.",
+            "<b>May contain:</b> gluten, egg, soya, celery, mustard.",
+            "<b>Возможно:</b> глютен, яйцо, соя, сельдерей, горчица."
+          ]
         },
         {
           "ad": "Köfte (Izgara)",
@@ -2082,7 +2187,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Кёфте (Köfte)",
           "desc": "Mangalda közde pişirilen el yoğurulmuş köfte, kimyon ve karabiber harmanıyla dışı kızarmış, içi sulu ve aromatik bir yoğunluk taşır.",
           "desc_en": "Hand-rolled köfte meatballs with our special spice blend, cooked over open fire.",
-          "desc_ru": "Котлетки ручной лепки с фирменной смесью специй, на открытом огне."
+          "desc_ru": "Котлетки ручной лепки с фирменной смесью специй, на открытом огне.",
+          "al": [
+            "<b>İçerir:</b> gluten (buğday), yumurta. <b>Olabilir:</b> soya, süt, kereviz, hardal, susam.",
+            "<b>Contains:</b> gluten (wheat), egg. <b>May contain:</b> soya, milk, celery, mustard, sesame.",
+            "<b>Содержит:</b> глютен (пшеница), яйцо. <b>Возможно:</b> соя, молоко, сельдерей, горчица, кунжут."
+          ]
         },
         {
           "ad": "Yeşil Elmalı Yoğurtlu Semizotu",
@@ -2125,7 +2235,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Портулак с зелёным яблоком и йогуртом",
           "desc": "Sabah pazarından gelen semizotu, yeşil elma ve soğuk yoğurtla birleşerek ferahlatıcı, hafif ekşili bir mevsim mezesi sunar.",
           "desc_en": "Fresh purslane, green apple and yoghurt sauce — a bright seasonal meze.",
-          "desc_ru": "Свежий портулак, зелёное яблоко и йогуртовый соус — лёгкая сезонная закуска."
+          "desc_ru": "Свежий портулак, зелёное яблоко и йогуртовый соус — лёгкая сезонная закуска.",
+          "al": [
+            "<b>İçerir:</b> süt.",
+            "<b>Contains:</b> milk.",
+            "<b>Содержит:</b> молоко."
+          ]
         },
         {
           "ad": "Humuslu Karnabahar",
@@ -2168,7 +2283,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Цветная капуста с хумусом",
           "desc": "Fırında yavaş közlenen karnabahar, kadifemsi humus ve taze kekikle buluşarak derin karamelizasyon notaları sunar.",
           "desc_en": "Marinated oven-roasted cauliflower with hummus and fresh herbs.",
-          "desc_ru": "Запечённая маринованная цветная капуста с хумусом и свежими травами."
+          "desc_ru": "Запечённая маринованная цветная капуста с хумусом и свежими травами.",
+          "al": [
+            "<b>İçerir:</b> susam. <b>Olabilir:</b> yer fıstığı, süt, sert kabuklu yemiş.",
+            "<b>Contains:</b> sesame. <b>May contain:</b> peanut, milk, tree nuts.",
+            "<b>Содержит:</b> кунжут. <b>Возможно:</b> арахис, молоко, орехи."
+          ]
         },
         {
           "ad": "Havuç Tarator",
@@ -2211,7 +2331,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Морковный таратор",
           "desc": "Kalkan zeytinyağıyla kıvam kazanan havuç püresi, sarımsak ve dövülmüş ceviz tarator sosuyla buluşarak keskin ve kremsi aromalar taşır.",
           "desc_en": "Creamy carrot purée with garlic and walnut tarator sauce.",
-          "desc_ru": "Нежное пюре из моркови с чесночно-ореховым соусом таратор."
+          "desc_ru": "Нежное пюре из моркови с чесночно-ореховым соусом таратор.",
+          "al": [
+            "<b>İçerir:</b> süt, sert kabuklu yemiş (ceviz).",
+            "<b>Contains:</b> milk, tree nuts (walnuts).",
+            "<b>Содержит:</b> молоко, орехи (грецкий орех)."
+          ]
         },
         {
           "ad": "Mücver",
@@ -2259,7 +2384,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Мюджвер (оладьи из кабачка)",
           "desc": "Sabah pazarından gelen taze kabak ve havuç, dereotu ile yoğrulup zeytinyağında kızartılır; dışı altın çıtır, içi sulu mücver.",
           "desc_en": "Traditional crispy fritters of zucchini, carrot and fresh herbs.",
-          "desc_ru": "Традиционные хрустящие оладьи из кабачка, моркови и свежих трав."
+          "desc_ru": "Традиционные хрустящие оладьи из кабачка, моркови и свежих трав.",
+          "al": [
+            "<b>İçerir:</b> gluten (buğday), yumurta.",
+            "<b>Contains:</b> gluten (wheat), egg.",
+            "<b>Содержит:</b> глютен (пшеница), яйцо."
+          ]
         },
         {
           "ad": "Piyaz",
@@ -2302,7 +2432,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Пияз (Piyaz)",
           "desc": "Kalkan zeytinyağıyla harmanlanan beyaz fasulye, taze soğan ve maydanozla canlı ve tok bir Akdeniz salatası sunar.",
           "desc_en": "White bean salad with onion, parsley and olive oil.",
-          "desc_ru": "Салат из белой фасоли с луком, петрушкой и оливковым маслом."
+          "desc_ru": "Салат из белой фасоли с луком, петрушкой и оливковым маслом.",
+          "al": [
+            "Tarifinde 14 alerjenden hiçbiri yok.",
+            "None of the 14 allergens in the recipe.",
+            "В рецепте нет ни одного из 14 аллергенов."
+          ]
         },
         {
           "ad": "Tereyağlı Türk Pilavı",
@@ -2338,9 +2473,14 @@ window.KALIMERA_DATA = {
           "ad_tr": "Tereyağlı Türk Pilavı",
           "ad_en": "Buttered Turkish Pilaf",
           "ad_ru": "Турецкий плов на сливочном масле",
-          "desc": "Tereyağında yavaş kavrulan pirinç, fındıksı aroma ve tane tane dokusuyla Türk sofrasının vazgeçilmez huzur lezzetidir.",
+          "desc": "Tereyağında yavaş kavrulan pirinç, tane tane dokusuyla Türk sofrasının vazgeçilmez huzur lezzetidir.",
           "desc_en": "Traditional rice pilaf toasted in butter, light and fluffy.",
-          "desc_ru": "Традиционный плов, обжаренный в сливочном масле — рассыпчатый и ароматный."
+          "desc_ru": "Традиционный плов, обжаренный в сливочном масле — рассыпчатый и ароматный.",
+          "al": [
+            "<b>İçerir:</b> gluten (buğday), süt. <b>Olabilir:</b> yumurta, soya, kereviz.",
+            "<b>Contains:</b> gluten (wheat), milk. <b>May contain:</b> egg, soya, celery.",
+            "<b>Содержит:</b> глютен (пшеница), молоко. <b>Возможно:</b> яйцо, соя, сельдерей."
+          ]
         },
         {
           "ad": "Baharatlı Fırın Sebzeler / Sade Patates",
@@ -2378,7 +2518,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Пряные овощи из духовки или картофель",
           "desc": "Mevsim sebzeleri baharatlı zeytinyağıyla fırında közlenir ya da altın sarısı çıtır kabuklu sade patates olarak sunulur.",
           "desc_en": "Spiced oven-roasted seasonal vegetables or golden plain potatoes.",
-          "desc_ru": "Сезонные овощи со специями из духовки или золотистый отварной картофель."
+          "desc_ru": "Сезонные овощи со специями из духовки или золотистый отварной картофель.",
+          "al": [
+            "Patates: tarifinde 14 alerjenden hiçbiri yok. Sebzeli isterseniz o günün sebzelerini sorun.",
+            "Potatoes: none of the 14 allergens in the recipe. If you choose the vegetables, ask which ones are used that day.",
+            "Картофель: в рецепте нет ни одного из 14 аллергенов. Если выберете овощи, уточните, какие будут в этот день."
+          ]
         },
         {
           "ad": "Tereyağlı Karides",
@@ -2416,7 +2561,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Креветки в сливочном масле",
           "desc": "Taze tereyağında kavrulan körpe karides, Kalkan kıyısının tazeliğini limon ve taze otlarla buluşturur.",
           "desc_en": "Sautéed prawns in butter with fresh herbs and lemon.",
-          "desc_ru": "Тигровые креветки, обжаренные в сливочном масле с травами и лимоном."
+          "desc_ru": "Креветки, обжаренные в сливочном масле с травами и лимоном.",
+          "al": [
+            "<b>İçerir:</b> kabuklu deniz ürünü, süt. <b>Olabilir:</b> sülfit.",
+            "<b>Contains:</b> crustaceans, milk. <b>May contain:</b> sulphites.",
+            "<b>Содержит:</b> ракообразные, молоко. <b>Возможно:</b> сульфиты."
+          ]
         },
         {
           "ad": "Mevsim Yeşillikleri Salatası",
@@ -2449,7 +2599,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Салат из сезонной зелени",
           "desc": "Sabah pazarından gelen taze yeşillikler, sızma zeytinyağı ve limonla hafifçe örtülerek canlı renk ve gevrekliğini korur.",
           "desc_en": "Fresh seasonal greens with olive oil and lemon dressing.",
-          "desc_ru": "Свежая сезонная зелень с заправкой из оливкового масла и лимона."
+          "desc_ru": "Свежая сезонная зелень с заправкой из оливкового масла и лимона.",
+          "al": [
+            "<b>Olabilir:</b> kereviz, hardal.",
+            "<b>May contain:</b> celery, mustard.",
+            "<b>Возможно:</b> сельдерей, горчица."
+          ]
         },
         {
           "ad": "Şefin Özel Tatlısı (porsiyon bütçesi)",
@@ -2483,11 +2638,16 @@ window.KALIMERA_DATA = {
             }
           ],
           "ad_tr": "Şefin Özel Tatlısı",
-          "ad_en": "Şefin Özel Tatlısı",
+          "ad_en": "Chef's Special Dessert",
           "ad_ru": "Фирменный десерт шефа",
           "desc": "Şefin sabah pazarından seçtiği taze malzemelerle her gün yeniden yaratılan ve her seferinde sürpriz sunan özel tatlı.",
           "desc_en": "Şefin sabah pazarından seçtiği taze malzemelerle her gün yeniden yaratılan ve her seferinde sürpriz sunan özel tatlı.",
-          "desc_ru": "Ежедневный авторский десерт от шеф-повара из свежих продуктов."
+          "desc_ru": "Ежедневный авторский десерт от шеф-повара из свежих продуктов.",
+          "al": [
+            "<b>Alerjen:</b> Her gün değişir. O günün tatlısını ve alerjenlerini Nurdan'a sorun.",
+            "<b>Allergens:</b> Changes daily. Ask Nurdan for the day's dessert and its allergens.",
+            "<b>Аллергены:</b> Меняется каждый день. Десерт дня и его аллергены уточните у Нурдан."
+          ]
         }
       ]
     },
@@ -2543,12 +2703,17 @@ window.KALIMERA_DATA = {
               "unit": "g"
             }
           ],
-          "ad_tr": "Özel Marineli Kemikçiz Tavuk But Fileto",
+          "ad_tr": "Özel Marineli Kemiksiz Tavuk But Fileto",
           "ad_en": "Boneless Chicken Thigh Fillet, Marinated",
           "ad_ru": "Куриное филе бедра в маринаде (без кости)",
           "desc": "Mangalda kömür ateşinde pişirilen, Kalkan zeytinyağı ve özel baharatlarla marine edilmiş sulu kemikçiz but fileto.",
           "desc_en": "Boneless thigh fillet marinated in our spice blend and olive oil, char-grilled until juicy.",
-          "desc_ru": "Филе бедра, маринованное в фирменных специях и оливковом масле, сочно приготовленное на гриле."
+          "desc_ru": "Филе бедра, маринованное в фирменных специях и оливковом масле, сочно приготовленное на гриле.",
+          "al": [
+            "<b>Olabilir:</b> gluten, soya, kereviz, hardal.",
+            "<b>May contain:</b> gluten, soya, celery, mustard.",
+            "<b>Возможно:</b> глютен, соя, сельдерей, горчица."
+          ]
         },
         {
           "ad": "Marineli Tavuk Kanatları",
@@ -2596,7 +2761,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Куриные крылышки в маринаде",
           "desc": "Sarımsak, limon ve gizli baharatlarla uzun süre marine edilmiş kanatlar, mangalda dışı çıtır içi sulu kızarır.",
           "desc_en": "Wings marinated with garlic, lemon and our secret spices — crispy outside, juicy inside.",
-          "desc_ru": "Крылышки с чесноком, лимоном и фирменными специями — хрустящие снаружи, сочные внутри."
+          "desc_ru": "Крылышки с чесноком, лимоном и фирменными специями — хрустящие снаружи, сочные внутри.",
+          "al": [
+            "<b>Olabilir:</b> gluten, soya, kereviz, hardal.",
+            "<b>May contain:</b> gluten, soya, celery, mustard.",
+            "<b>Возможно:</b> глютен, соя, сельдерей, горчица."
+          ]
         },
         {
           "ad": "Renkli Biberli Tavuk Şiş",
@@ -2639,7 +2809,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Шашлык из курицы с цветным перцем (Tavuk Şiş)",
           "desc": "Renkli biberler ve soğanla dizilmiş tavuk şiş, özel marine sosuyla kömür ateşinde dumanlanarak pişirilir.",
           "desc_en": "Chicken skewers in our special spicy marinade with colourful bell peppers and onions.",
-          "desc_ru": "Куриные шашлычки в остром фирменном маринаде с разноцветным перцем и луком."
+          "desc_ru": "Куриные шашлычки в остром фирменном маринаде с разноцветным перцем и луком.",
+          "al": [
+            "<b>Olabilir:</b> gluten, soya, kereviz, hardal.",
+            "<b>May contain:</b> gluten, soya, celery, mustard.",
+            "<b>Возможно:</b> глютен, соя, сельдерей, горчица."
+          ]
         },
         {
           "ad": "Mücver",
@@ -2692,7 +2867,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Мюджвер (оладьи из кабачка)",
           "desc": "Kabak, havuç, patates ve taze otlarla yoğrulan, dışı çıtır altın rengi ev yapımı mücver köfteleri.",
           "desc_en": "Crispy fritters of zucchini, carrot, potato and fresh herbs.",
-          "desc_ru": "Хрустящие котлетки из кабачка, моркови, картофеля и свежих трав."
+          "desc_ru": "Хрустящие котлетки из кабачка, моркови, картофеля и свежих трав.",
+          "al": [
+            "<b>İçerir:</b> gluten (buğday), yumurta.",
+            "<b>Contains:</b> gluten (wheat), egg.",
+            "<b>Содержит:</b> глютен (пшеница), яйцо."
+          ]
         },
         {
           "ad": "Babagannuş",
@@ -2735,7 +2915,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Бабагануш",
           "desc": "Közlenmiş patlıcanın duman aromasıyla tahin, sarımsak ve limonun buluştuğu kadife dokulu geleneksel Levant mezesi.",
           "desc_en": "Traditional Levantine meze of smoked eggplant, tahini, garlic and lemon.",
-          "desc_ru": "Традиционная левантийская закуска из запечённого баклажана, тахини, чеснока и лимона."
+          "desc_ru": "Традиционная левантийская закуска из запечённого баклажана, тахини, чеснока и лимона.",
+          "al": [
+            "<b>İçerir:</b> susam. <b>Olabilir:</b> yer fıstığı, sert kabuklu yemiş.",
+            "<b>Contains:</b> sesame. <b>May contain:</b> peanut, tree nuts.",
+            "<b>Содержит:</b> кунжут. <b>Возможно:</b> арахис, орехи."
+          ]
         },
         {
           "ad": "Peri Peri Sos",
@@ -2783,7 +2968,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Соус пери-пери",
           "desc": "Ateşli Afrika biberi, sarımsak ve taze limondan ev yapımı, damakta uzun süre yanan keskin bir acı sos.",
           "desc_en": "House-made hot sauce with African chillies, garlic and lemon.",
-          "desc_ru": "Домашний острый соус с африканским перцем, чесноком и лимоном."
+          "desc_ru": "Домашний острый соус с африканским перцем, чесноком и лимоном.",
+          "al": [
+            "<b>Olabilir:</b> gluten, soya, kereviz, hardal, sülfit.",
+            "<b>May contain:</b> gluten, soya, celery, mustard, sulphites.",
+            "<b>Возможно:</b> глютен, соя, сельдерей, горчица, сульфиты."
+          ]
         },
         {
           "ad": "Taze Otlu Sarımsaklı Sos",
@@ -2821,7 +3011,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Чесночно-травяной соус",
           "desc": "Taze maydanoz, dereotu ve sarımsağın kremamsı beyazlıkta eridiği, ferahlatıcı ev yapımı beyaz sos.",
           "desc_en": "Creamy white sauce with fresh parsley, dill and garlic.",
-          "desc_ru": "Кремовый белый соус со свежей петрушкой, укропом и чесноком."
+          "desc_ru": "Кремовый белый соус со свежей петрушкой, укропом и чесноком.",
+          "al": [
+            "<b>İçerir:</b> süt. <b>Olabilir:</b> yumurta, hardal.",
+            "<b>Contains:</b> milk. <b>May contain:</b> egg, mustard.",
+            "<b>Содержит:</b> молоко. <b>Возможно:</b> яйцо, горчица."
+          ]
         },
         {
           "ad": "Barbekü Sosu (ev yapımı)",
@@ -2864,7 +3059,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Соус барбекю",
           "desc": "Domates, bal ve tütsü baharatlarıyla yavaş pişirilen, dumanı burnunuza kadar gelen ev yapımı barbekü sosu.",
           "desc_en": "House-made smoky BBQ sauce simmered with tomato, honey and spices.",
-          "desc_ru": "Домашний дымный соус барбекю на томате, мёде и специях."
+          "desc_ru": "Домашний дымный соус барбекю на томате, мёде и специях.",
+          "al": [
+            "<b>Olabilir:</b> gluten, soya, kereviz, hardal, sülfit.",
+            "<b>May contain:</b> gluten, soya, celery, mustard, sulphites.",
+            "<b>Возможно:</b> глютен, соя, сельдерей, горчица, сульфиты."
+          ]
         },
         {
           "ad": "Avokado Soslu Yeşil Salata",
@@ -2902,7 +3102,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Зелёный салат с соусом из авокадо",
           "desc": "Kalkan zeytinyağı ve taze limonun avokadoyla buluştuğu kadife dressing, karışık yeşilliklerle sergilenir.",
           "desc_en": "Mixed greens, fresh avocado and lemon-olive-oil dressing.",
-          "desc_ru": "Микс зелени, свежий авокадо и заправка из оливкового масла и лимона."
+          "desc_ru": "Микс зелени, свежий авокадо и заправка из оливкового масла и лимона.",
+          "al": [
+            "<b>Olabilir:</b> kereviz, hardal.",
+            "<b>May contain:</b> celery, mustard.",
+            "<b>Возможно:</b> сельдерей, горчица."
+          ]
         },
         {
           "ad": "Türk Ekmekleri",
@@ -2923,9 +3128,14 @@ window.KALIMERA_DATA = {
           "ad_tr": "Türk Ekmekleri",
           "ad_en": "Turkish Breads",
           "ad_ru": "Турецкий хлеб",
-          "desc": "Mangal sofrasını tamamlayan taze lavaş, yumuşacık bazlama ve etişi maşalı geleneksel Türk ekmekleri.",
-          "desc_en": "Lavash, bazlama and tongue-shaped flatbread.",
-          "desc_ru": "Лаваш, базлама и плоский турецкий хлеб «этиши»."
+          "desc": "Mangal sofrasını tamamlayan taze lavaş, yumuşacık bazlama ve geleneksel Türk ekmekleri.",
+          "desc_en": "Lavash, bazlama and sourdough bread.",
+          "desc_ru": "Лаваш, базлама и хлеб на закваске.",
+          "al": [
+            "<b>İçerir:</b> gluten (buğday). <b>Olabilir:</b> yumurta, süt, susam.",
+            "<b>Contains:</b> gluten (wheat). <b>May contain:</b> egg, milk, sesame.",
+            "<b>Содержит:</b> глютен (пшеница). <b>Возможно:</b> яйцо, молоко, кунжут."
+          ]
         }
       ]
     },
@@ -2981,7 +3191,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Сибас в виноградных листьях (Levrek)",
           "desc": "Asma yaprağına sarılı Akdeniz levreği, kömür ateşinde yavaşça pişerken duman ve limon kokusu birbirine karışır.",
           "desc_en": "Mediterranean sea bass in our marinade, wrapped in vine leaves and slow-grilled over embers.",
-          "desc_ru": "Средиземноморский сибас в фирменном маринаде, завёрнутый в виноградные листья, медленно приготовленный на углях."
+          "desc_ru": "Средиземноморский сибас в фирменном маринаде, завёрнутый в виноградные листья, медленно приготовленный на углях.",
+          "al": [
+            "<b>İçerir:</b> balık. <b>Olabilir:</b> gluten, soya, kereviz, hardal, sülfit.",
+            "<b>Contains:</b> fish. <b>May contain:</b> gluten, soya, celery, mustard, sulphites.",
+            "<b>Содержит:</b> рыба. <b>Возможно:</b> глютен, соя, сельдерей, горчица, сульфиты."
+          ]
         },
         {
           "ad": "Marineli Somon",
@@ -3024,7 +3239,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Лосось в маринаде (Somon)",
           "desc": "Limon ve özel baharatlarla marine edilmiş somon fileto, közde çıtır dış kabuğuyla sofranıza gelir.",
           "desc_en": "Salmon fillet marinated with our spice blend and lemon, perfectly char-grilled.",
-          "desc_ru": "Филе лосося в фирменных специях и лимоне, идеально приготовленное на гриле."
+          "desc_ru": "Филе лосося в фирменных специях и лимоне, идеально приготовленное на гриле.",
+          "al": [
+            "<b>İçerir:</b> balık. <b>Olabilir:</b> gluten, soya, kereviz, hardal.",
+            "<b>Contains:</b> fish. <b>May contain:</b> gluten, soya, celery, mustard.",
+            "<b>Содержит:</b> рыба. <b>Возможно:</b> глютен, соя, сельдерей, горчица."
+          ]
         },
         {
           "ad": "Adaçaylı Fırın Sebzeler",
@@ -3067,7 +3287,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Овощи с шалфеем из духовки",
           "desc": "Mevsim sebzeleri taze adaçayı ve Kalkan zeytinyağıyla fırına girer, közlenmiş rengi ve derin aromasıyla masaya çıkar.",
           "desc_en": "Seasonal vegetables roasted with fresh sage, served alongside the fish.",
-          "desc_ru": "Сезонные овощи с шалфеем — отличный гарнир к рыбе."
+          "desc_ru": "Сезонные овощи с шалфеем — отличный гарнир к рыбе.",
+          "al": [
+            "Tarifinde 14 alerjenden hiçbiri yok.",
+            "None of the 14 allergens in the recipe.",
+            "В рецепте нет ни одного из 14 аллергенов."
+          ]
         },
         {
           "ad": "Izgara Zeytin",
@@ -3100,7 +3325,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Оливки на гриле",
           "desc": "Siyah ve yeşil zeytinler közde kabarınca taze kekik ve biberiye ile buluşur, çıtır kabukla servis edilir.",
           "desc_en": "Char-grilled black and green olives with fresh herbs.",
-          "desc_ru": "Чёрные и зелёные оливки на гриле со свежими травами."
+          "desc_ru": "Чёрные и зелёные оливки на гриле со свежими травами.",
+          "al": [
+            "<b>Olabilir:</b> sülfit.",
+            "<b>May contain:</b> sulphites.",
+            "<b>Возможно:</b> сульфиты."
+          ]
         },
         {
           "ad": "Humuslu Taze Otlu Karnabahar",
@@ -3148,7 +3378,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Цветная капуста с хумусом и травами",
           "desc": "Marine edilen karnabahar fırında közlenip taze otlarla süslenir, kremsi humusla birlikte kadifemsi bir doku sunar.",
           "desc_en": "Roasted marinated cauliflower with hummus and fresh herbs.",
-          "desc_ru": "Запечённая маринованная цветная капуста с хумусом и свежими травами."
+          "desc_ru": "Запечённая маринованная цветная капуста с хумусом и свежими травами.",
+          "al": [
+            "<b>İçerir:</b> susam. <b>Olabilir:</b> yer fıstığı, süt, sert kabuklu yemiş.",
+            "<b>Contains:</b> sesame. <b>May contain:</b> peanut, milk, tree nuts.",
+            "<b>Содержит:</b> кунжут. <b>Возможно:</b> арахис, молоко, орехи."
+          ]
         },
         {
           "ad": "Yeşil Elmalı Çilekli Süzme Yoğurt",
@@ -3186,7 +3421,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Греческий йогурт с зелёным яблоком и клубникой",
           "desc": "Kalın süzme yoğurt, limon kabuğu rendesinin ferahlığında yeşil elma dilimleri ve çilek sosuyla taçlanır.",
           "desc_en": "Strained yoghurt topped with green apple and strawberry sauce — refreshing meze.",
-          "desc_ru": "Густой греческий йогурт с зелёным яблоком и клубничным соусом — освежающая закуска."
+          "desc_ru": "Густой греческий йогурт с зелёным яблоком и клубничным соусом — освежающая закуска.",
+          "al": [
+            "<b>İçerir:</b> süt.",
+            "<b>Contains:</b> milk.",
+            "<b>Содержит:</b> молоко."
+          ]
         },
         {
           "ad": "Taze Otlu Sarımsaklı Sos",
@@ -3224,7 +3464,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Чесночно-травяной соус",
           "desc": "Taze maydanoz, dereotu ve sarımsakla hazırlanan kremsi sos, bir tutam limonla dengelenerek balığı tamamlar.",
           "desc_en": "Creamy white sauce with fresh parsley, dill and garlic.",
-          "desc_ru": "Кремовый белый соус с петрушкой, укропом и чесноком."
+          "desc_ru": "Кремовый белый соус с петрушкой, укропом и чесноком.",
+          "al": [
+            "<b>İçerir:</b> süt. <b>Olabilir:</b> yumurta, hardal.",
+            "<b>Contains:</b> milk. <b>May contain:</b> egg, mustard.",
+            "<b>Содержит:</b> молоко. <b>Возможно:</b> яйцо, горчица."
+          ]
         },
         {
           "ad": "Limonlu Tereyağı Sosu",
@@ -3257,7 +3502,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Лимонно-сливочный соус",
           "desc": "Taze sıkılmış limon suyu ve eritilmiş tereyağı birleşince ızgara balığı giydirecek en kadifemsi sos doğar.",
           "desc_en": "Classic fish sauce of fresh lemon juice and butter.",
-          "desc_ru": "Классический рыбный соус из свежего лимонного сока и сливочного масла."
+          "desc_ru": "Классический рыбный соус из свежего лимонного сока и сливочного масла.",
+          "al": [
+            "<b>İçerir:</b> süt.",
+            "<b>Contains:</b> milk.",
+            "<b>Содержит:</b> молоко."
+          ]
         },
         {
           "ad": "Acı Tatlı Özel Sos",
@@ -3292,10 +3542,15 @@ window.KALIMERA_DATA = {
           ],
           "ad_tr": "Acı Tatlı Özel Sos",
           "ad_en": "Sweet & Spicy Special Sauce",
-          "ad_ru": "Кисло-острый фирменный соус",
+          "ad_ru": "Сладко-острый фирменный соус",
           "desc": "Şefin özel tarifiyle hazırlanan bu sos, acı ve tatlıyı limon dokunuşuyla dengeleyerek damakta iz bırakır.",
           "desc_en": "Şefin özel tarifiyle hazırlanan bu sos, acı ve tatlıyı limon dokunuşuyla dengeleyerek damakta iz bırakır.",
-          "desc_ru": "Сбалансированный кисло-острый соус по секретному рецепту шефа."
+          "desc_ru": "Сбалансированный сладко-острый соус по секретному рецепту шефа.",
+          "al": [
+            "<b>İçerir:</b> gluten (buğday), soya.",
+            "<b>Contains:</b> gluten (wheat), soya.",
+            "<b>Содержит:</b> глютен (пшеница), соя."
+          ]
         },
         {
           "ad": "Roka Tulum Salatası",
@@ -3333,7 +3588,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Салат с рукколой и сыром тулум",
           "desc": "Tazeliği sabah toplanan rokalar, Kalkan zeytinyağı ve limon sosuyla buluşunca tulum peynirinin yoğun aromasını dengeler.",
           "desc_en": "Fresh rocket and tulum cheese with olive oil and lemon dressing.",
-          "desc_ru": "Свежая руккола и сыр «тулум» с оливковым маслом и лимонной заправкой."
+          "desc_ru": "Свежая руккола и сыр «тулум» с оливковым маслом и лимонной заправкой.",
+          "al": [
+            "<b>İçerir:</b> süt.",
+            "<b>Contains:</b> milk.",
+            "<b>Содержит:</b> молоко."
+          ]
         },
         {
           "ad": "Türk Ekmekleri",
@@ -3361,7 +3621,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Турецкий хлеб",
           "desc": "Kömür ateşinde pişen sıcak bazlama, taze lavaş ve ekşi mayalı ekmekle masaya gelen gerçek bir Akdeniz sofrası geleneği.",
           "desc_en": "Lavash, bazlama and sourdough varieties.",
-          "desc_ru": "Лаваш, базлама и хлеб на закваске."
+          "desc_ru": "Лаваш, базлама и хлеб на закваске.",
+          "al": [
+            "<b>İçerir:</b> gluten (buğday). <b>Olabilir:</b> yumurta, süt, susam.",
+            "<b>Contains:</b> gluten (wheat). <b>May contain:</b> egg, milk, sesame.",
+            "<b>Содержит:</b> глютен (пшеница). <b>Возможно:</b> яйцо, молоко, кунжут."
+          ]
         }
       ]
     },
@@ -3397,7 +3662,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Яичница с суджуком (Sucuklu Yumurta)",
           "desc": "Bakır sahanda kızaran taze sucuğun yağında köy yumurtası, kahvaltı sofralarının vazgeçilmez lezzeti.",
           "desc_en": "Village eggs cooked sunny-side-up or to taste with fresh Turkish sucuk sausage.",
-          "desc_ru": "Деревенские яйца со свежим суджуком, глазунья или по вашему вкусу."
+          "desc_ru": "Деревенские яйца со свежим суджуком, глазунья или по вашему вкусу.",
+          "al": [
+            "<b>İçerir:</b> yumurta, süt. <b>Olabilir:</b> gluten, soya, kereviz, hardal, sülfit.",
+            "<b>Contains:</b> egg, milk. <b>May contain:</b> gluten, soya, celery, mustard, sulphites.",
+            "<b>Содержит:</b> яйцо, молоко. <b>Возможно:</b> глютен, соя, сельдерей, горчица, сульфиты."
+          ]
         },
         {
           "ad": "Patates Kızartması",
@@ -3425,7 +3695,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Жареный картофель",
           "desc": "Taze yağda altın kıvamına kavrulan patates kızartması, dışı çıtır içi yumuşacık, her lokmada doyurucu.",
           "desc_en": "Crispy golden fried potatoes, fresh from the pan.",
-          "desc_ru": "Хрустящий золотистый картофель фри на свежем масле."
+          "desc_ru": "Хрустящий золотистый картофель фри на свежем масле.",
+          "al": [
+            "<b>Olabilir:</b> gluten, yumurta, süt.",
+            "<b>May contain:</b> gluten, egg, milk.",
+            "<b>Возможно:</b> глютен, яйцо, молоко."
+          ]
         },
         {
           "ad": "Beyaz Peynirli Sigara Böreği",
@@ -3460,10 +3735,15 @@ window.KALIMERA_DATA = {
           ],
           "ad_tr": "Beyaz Peynirli Sigara Böreği",
           "ad_en": "Sigara Böreği with Feta",
-          "ad_ru": "Сигара бёреги с фетой",
+          "ad_ru": "Сигара-бёрек с сыром фета",
           "desc": "Taze maydanoz ve beyaz peynirle doldurulmuş yufkalar, sıcak yağda kıpkırmızı çıtırlığa kavuşturulmuş.",
           "desc_en": "Crispy phyllo rolls stuffed with white feta cheese and fresh parsley.",
-          "desc_ru": "Хрустящие трубочки из теста фило с белым сыром и петрушкой."
+          "desc_ru": "Хрустящие трубочки из теста фило с белым сыром и петрушкой.",
+          "al": [
+            "<b>İçerir:</b> gluten (buğday), yumurta, süt.",
+            "<b>Contains:</b> gluten (wheat), egg, milk.",
+            "<b>Содержит:</b> глютен (пшеница), яйцо, молоко."
+          ]
         },
         {
           "ad": "Şarküteri Tabağı (sebze)",
@@ -3496,12 +3776,17 @@ window.KALIMERA_DATA = {
               "unit": "g"
             }
           ],
-          "ad_tr": "Şarküteri Tabağı",
-          "ad_en": "Charcuterie Plate",
+          "ad_tr": "Söğüş Tabağı",
+          "ad_en": "Fresh Vegetable Plate",
           "ad_ru": "Овощное ассорти",
           "desc": "Sabah pazarından gelen domates, salatalık, roka ve maydanoz; limon dilimleriyle ferahlatıcı bir sofra köşesi.",
-          "desc_en": "Served with tomato, cucumber, rocket, parsley and lemon wedges.",
-          "desc_ru": "Помидоры, огурцы, руккола, петрушка и дольки лимона."
+          "desc_en": "Tomato, cucumber, rocket, parsley and lemon wedges.",
+          "desc_ru": "Помидоры, огурцы, руккола, петрушка и дольки лимона.",
+          "al": [
+            "Tarifinde 14 alerjenden hiçbiri yok.",
+            "None of the 14 allergens in the recipe.",
+            "В рецепте нет ни одного из 14 аллергенов."
+          ]
         },
         {
           "ad": "Dört Çeşit Peynir",
@@ -3534,7 +3819,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Четыре вида сыра",
           "desc": "Beyaz peynir, Ezine peyniri, eski kaşar, köy peyniri ve Bergama tulum — her biri kendine özgü derin bir tat.",
           "desc_en": "White feta, Ezine cheese, aged kaşar, village cheese and Bergama tulum.",
-          "desc_ru": "Белый сыр, сыр Эзине, выдержанный кашар, деревенский сыр и тулум из Бергамы."
+          "desc_ru": "Белый сыр, сыр Эзине, выдержанный кашар, деревенский сыр и тулум из Бергамы.",
+          "al": [
+            "<b>İçerir:</b> süt.",
+            "<b>Contains:</b> milk.",
+            "<b>Содержит:</b> молоко."
+          ]
         },
         {
           "ad": "Yeşil ve Siyah Zeytin",
@@ -3567,7 +3857,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Зелёные и чёрные оливки",
           "desc": "Kalkan zeytinyağı ve taze kekikle marine edilmiş yerli bahçe zeytinleri, sabah sofrasının sessiz asili.",
           "desc_en": "Local garden olives marinated with olive oil and thyme.",
-          "desc_ru": "Местные садовые оливки в маринаде из оливкового масла и тимьяна."
+          "desc_ru": "Местные садовые оливки в маринаде из оливкового масла и тимьяна.",
+          "al": [
+            "<b>Olabilir:</b> sülfit.",
+            "<b>May contain:</b> sulphites.",
+            "<b>Возможно:</b> сульфиты."
+          ]
         },
         {
           "ad": "Reçel · Tahin · Pekmez · Bal",
@@ -3610,7 +3905,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Три варенья · Тахини · Пекмез · Мёд",
           "desc": "Ev yapımı çilek, kayısı ve incir reçeli; tahin, üzüm pekmezi ve çiçek balı — her lokmada farklı bir tatma anı.",
           "desc_en": "House-made strawberry, apricot and fig jams; tahini, grape molasses and flower honey.",
-          "desc_ru": "Домашнее варенье из клубники, абрикоса и инжира; тахини, виноградный пекмез и цветочный мёд."
+          "desc_ru": "Домашнее варенье из клубники, абрикоса и инжира; тахини, виноградный пекмез и цветочный мёд.",
+          "al": [
+            "<b>İçerir:</b> susam. <b>Olabilir:</b> yer fıstığı, sert kabuklu yemiş, sülfit.",
+            "<b>Contains:</b> sesame. <b>May contain:</b> peanut, tree nuts, sulphites.",
+            "<b>Содержит:</b> кунжут. <b>Возможно:</b> арахис, орехи, сульфиты."
+          ]
         },
         {
           "ad": "Kaymak ve Yoğurt",
@@ -3633,7 +3933,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Каймак и йогурт",
           "desc": "Köy sütünden hazırlanmış kadifemsi kaymak ve taze süzme yoğurt, sofranın en saf ve kremsi doygunluğu.",
           "desc_en": "Fresh kaymak (clotted cream) and full-fat strained yoghurt from village milk.",
-          "desc_ru": "Свежий каймак (густые сливки) и жирный греческий йогурт из деревенского молока."
+          "desc_ru": "Свежий каймак (густые сливки) и жирный греческий йогурт из деревенского молока.",
+          "al": [
+            "<b>İçerir:</b> süt.",
+            "<b>Contains:</b> milk.",
+            "<b>Содержит:</b> молоко."
+          ]
         },
         {
           "ad": "Mevsim Meyveleri",
@@ -3666,7 +3971,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Сезонные фрукты",
           "desc": "Günlük hasattan karpuz, kavun, şeftali ve üzüm; sabah sofrasına serinlik ve tatlılık katan mevsim meyveleri.",
           "desc_en": "Fresh daily fruits — watermelon, melon, peach and grapes.",
-          "desc_ru": "Ежедневные свежие фрукты — арбуз, дыня, персик и виноград."
+          "desc_ru": "Ежедневные свежие фрукты — арбуз, дыня, персик и виноград.",
+          "al": [
+            "Tarifinde 14 alerjenden hiçbiri yok.",
+            "None of the 14 allergens in the recipe.",
+            "В рецепте нет ни одного из 14 аллергенов."
+          ]
         },
         {
           "ad": "Mevsim Ekmeği ve Simit",
@@ -3689,7 +3999,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Сезонный хлеб и симит",
           "desc": "Sabah fırınından çıkmış taze simit, kepekli ve beyaz ekmek — her ısırıkta içten gelen sıcaklık.",
           "desc_en": "Fresh-baked bread varieties — simit, wholewheat and white.",
-          "desc_ru": "Свежевыпеченный хлеб — симит, цельнозерновой и белый."
+          "desc_ru": "Свежевыпеченный хлеб — симит, цельнозерновой и белый.",
+          "al": [
+            "<b>İçerir:</b> gluten (buğday), susam. <b>Olabilir:</b> yumurta, soya, süt.",
+            "<b>Contains:</b> gluten (wheat), sesame. <b>May contain:</b> egg, soya, milk.",
+            "<b>Содержит:</b> глютен (пшеница), кунжут. <b>Возможно:</b> яйцо, соя, молоко."
+          ]
         },
         {
           "ad": "Portakal Suyu (taze sıkma)",
@@ -3707,7 +4022,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Апельсиновый сок",
           "desc": "Günlük taze sıkılmış portakal suyu, katkısız ve buz gibi soğuk; sabah sofrasının en ferahlatıcı açılışı.",
           "desc_en": "Freshly squeezed orange juice, additive-free and chilled.",
-          "desc_ru": "Свежевыжатый апельсиновый сок, без добавок, охлаждённый."
+          "desc_ru": "Свежевыжатый апельсиновый сок, без добавок, охлаждённый.",
+          "al": [
+            "Tarifinde 14 alerjenden hiçbiri yok.",
+            "None of the 14 allergens in the recipe.",
+            "В рецепте нет ни одного из 14 аллергенов."
+          ]
         },
         {
           "ad": "Kahve ve Çay",
@@ -3735,7 +4055,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Кофе и чай",
           "desc": "Taze demleme demlikten akan siyah çay, yanında Türk kahvesi, filtre kahve ya da nescafé seçeneğiyle.",
           "desc_en": "Turkish coffee, filter coffee or Nescafé — with freshly brewed black tea.",
-          "desc_ru": "Турецкий кофе, фильтр-кофе или Nescafé — со свежезаваренным чёрным чаем."
+          "desc_ru": "Турецкий кофе, фильтр-кофе или Nescafé — со свежезаваренным чёрным чаем.",
+          "al": [
+            "<b>Olabilir:</b> süt.",
+            "<b>May contain:</b> milk.",
+            "<b>Возможно:</b> молоко."
+          ]
         }
       ]
     },
@@ -3791,7 +4116,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Сибас в виноградных листьях (Levrek)",
           "desc": "Asma yaprağına sarılı Akdeniz levreği, kömür ateşinde yavaşça pişerken duman ve limon kokusu birbirine karışır.",
           "desc_en": "Mediterranean sea bass in our marinade, wrapped in vine leaves and slow-grilled over embers.",
-          "desc_ru": "Средиземноморский сибас в фирменном маринаде, завёрнутый в виноградные листья, медленно приготовленный на углях."
+          "desc_ru": "Средиземноморский сибас в фирменном маринаде, завёрнутый в виноградные листья, медленно приготовленный на углях.",
+          "al": [
+            "<b>İçerir:</b> balık. <b>Olabilir:</b> gluten, soya, kereviz, hardal, sülfit.",
+            "<b>Contains:</b> fish. <b>May contain:</b> gluten, soya, celery, mustard, sulphites.",
+            "<b>Содержит:</b> рыба. <b>Возможно:</b> глютен, соя, сельдерей, горчица, сульфиты."
+          ]
         },
         {
           "ad": "Özel Soslu Kuzu But",
@@ -3869,7 +4199,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Ягнятина под фирменным соусом (Kuzu But)",
           "desc": "Yavaş fırında pişirilen kuzu but, öz suyuna batan körpe patatesler ve közlenmiş mantarla buluşuyor.",
           "desc_en": "Slow-roasted lamb leg in our special sauce, served with baby potatoes and oven-baked mushrooms.",
-          "desc_ru": "Молодая баранина в фирменном соусе, с молодым картофелем и запечёнными грибами."
+          "desc_ru": "Молодая баранина в фирменном соусе, с молодым картофелем и запечёнными грибами.",
+          "al": [
+            "<b>İçerir:</b> süt, sülfit. <b>Olabilir:</b> yumurta, balık. <b>Alkol:</b> kırmızı şarap.",
+            "<b>Contains:</b> milk, sulphites. <b>May contain:</b> egg, fish. <b>Alcohol:</b> red wine.",
+            "<b>Содержит:</b> молоко, сульфиты. <b>Возможно:</b> яйцо, рыба. <b>Алкоголь:</b> красное вино."
+          ]
         },
         {
           "ad": "Hünkar Beğendi",
@@ -3947,7 +4282,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Хюнкяр Беенди (Hünkar Beğendi)",
           "desc": "Yavaş pişen dana sote, közlenmiş patlıcandan yapılma kadifemsi beğendi üzerinde domates sosuyla buluşur.",
           "desc_en": "Slow-braised beef in tomato sauce served on smoked eggplant purée — a traditional Ottoman recipe.",
-          "desc_ru": "Тушёная говядина в томатном соусе на пюре из запечённого баклажана — османский классик."
+          "desc_ru": "Тушёная говядина в томатном соусе на пюре из запечённого баклажана — османский классик.",
+          "al": [
+            "<b>İçerir:</b> gluten (buğday), süt.",
+            "<b>Contains:</b> gluten (wheat), milk.",
+            "<b>Содержит:</b> глютен (пшеница), молоко."
+          ]
         },
         {
           "ad": "Saganaki (Deniz Mahsulleri)",
@@ -4000,7 +4340,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Саганаки (морепродукты)",
           "desc": "Taze karides, kalamar ve midye fırında domates sosunda pişirilir, üzeri erimiş peynirle kapanarak sıcak servis edilir.",
           "desc_en": "Prawns, calamari and mussels in tomato sauce with melted cheese.",
-          "desc_ru": "Креветки, кальмары и мидии в томатном соусе с расплавленным сыром."
+          "desc_ru": "Креветки, кальмары и мидии в томатном соусе с расплавленным сыром.",
+          "al": [
+            "<b>İçerir:</b> kabuklu deniz ürünü, süt, yumuşakça. <b>Olabilir:</b> sülfit.",
+            "<b>Contains:</b> crustaceans, milk, molluscs. <b>May contain:</b> sulphites.",
+            "<b>Содержит:</b> ракообразные, молоко, моллюски. <b>Возможно:</b> сульфиты."
+          ]
         },
         {
           "ad": "Humuslu Karnabahar",
@@ -4053,7 +4398,65 @@ window.KALIMERA_DATA = {
           "ad_ru": "Цветная капуста с хумусом",
           "desc": "Fırında yavaş közlenen karnabahar, kadifemsi humus ve taze kekikle buluşarak derin karamelizasyon notaları sunar.",
           "desc_en": "Marinated oven-roasted cauliflower with hummus and fresh herbs.",
-          "desc_ru": "Запечённая маринованная цветная капуста с хумусом и свежими травами."
+          "desc_ru": "Запечённая маринованная цветная капуста с хумусом и свежими травами.",
+          "al": [
+            "<b>İçerir:</b> susam. <b>Olabilir:</b> yer fıstığı, süt, sert kabuklu yemiş.",
+            "<b>Contains:</b> sesame. <b>May contain:</b> peanut, milk, tree nuts.",
+            "<b>Содержит:</b> кунжут. <b>Возможно:</b> арахис, молоко, орехи."
+          ]
+        },
+        {
+          "ad": "Zeytinyağlı Fırın Dolma Biber",
+          "bolum": "Meze",
+          "kcal": 266,
+          "items": [
+            {
+              "id": "M027",
+              "qty": 80,
+              "unit": "g"
+            },
+            {
+              "id": "M051",
+              "qty": 30,
+              "unit": "g"
+            },
+            {
+              "id": "M020",
+              "qty": 15,
+              "unit": "g"
+            },
+            {
+              "id": "M016",
+              "qty": 15,
+              "unit": "g"
+            },
+            {
+              "id": "M074",
+              "qty": 15,
+              "unit": "ml"
+            },
+            {
+              "id": "M040",
+              "qty": 0.1,
+              "unit": "demet"
+            },
+            {
+              "id": "M038",
+              "qty": 0.05,
+              "unit": "demet"
+            }
+          ],
+          "ad_tr": "Zeytinyağlı Fırın Dolma Biber",
+          "ad_en": "Stuffed Peppers in Olive Oil",
+          "ad_ru": "Фаршированный перец в оливковом масле",
+          "desc": "Pirinç dolgulu biberler Kalkan zeytinyağıyla fırında yavaşça pişirilir; her lokmada Akdeniz'in sıcaklığı hissedilir.",
+          "desc_en": "Bell peppers stuffed with rice filling and baked in olive oil.",
+          "desc_ru": "Сладкий перец с рисовой начинкой, запечённый в оливковом масле.",
+          "al": [
+            "Tarifinde 14 alerjenden hiçbiri yok.",
+            "None of the 14 allergens in the recipe.",
+            "В рецепте нет ни одного из 14 аллергенов."
+          ]
         },
         {
           "ad": "Tulum Peynirli Karpuz Roka Salatası",
@@ -4106,55 +4509,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Салат с арбузом, рукколой и сыром тулум",
           "desc": "Soğuk karpuzun tatlılığı, ufalanmış tulum peynirine ve taze rokaya limonlu vinaigretle bağlanır.",
           "desc_en": "Fresh watermelon, rocket and tulum cheese with a citrus vinaigrette.",
-          "desc_ru": "Свежий арбуз, руккола и сыр «тулум» под лимонной заправкой."
-        },
-        {
-          "ad": "Zeytinyağlı Fırın Dolma Biber",
-          "bolum": "Meze",
-          "kcal": 266,
-          "items": [
-            {
-              "id": "M027",
-              "qty": 80,
-              "unit": "g"
-            },
-            {
-              "id": "M051",
-              "qty": 30,
-              "unit": "g"
-            },
-            {
-              "id": "M020",
-              "qty": 15,
-              "unit": "g"
-            },
-            {
-              "id": "M016",
-              "qty": 15,
-              "unit": "g"
-            },
-            {
-              "id": "M074",
-              "qty": 15,
-              "unit": "ml"
-            },
-            {
-              "id": "M040",
-              "qty": 0.1,
-              "unit": "demet"
-            },
-            {
-              "id": "M038",
-              "qty": 0.05,
-              "unit": "demet"
-            }
-          ],
-          "ad_tr": "Zeytinyağlı Fırın Dolma Biber",
-          "ad_en": "Stuffed Peppers in Olive Oil",
-          "ad_ru": "Фаршированный перец в оливковом масле",
-          "desc": "Pirinç dolgulu biberler Kalkan zeytinyağıyla fırında yavaşça pişirilir; her lokmada Akdeniz'in sıcaklığı hissedilir.",
-          "desc_en": "Bell peppers stuffed with rice filling and baked in olive oil.",
-          "desc_ru": "Сладкий перец с рисовой начинкой, запечённый в оливковом масле."
+          "desc_ru": "Свежий арбуз, руккола и сыр «тулум» под лимонной заправкой.",
+          "al": [
+            "<b>İçerir:</b> süt. <b>Olabilir:</b> hardal, sülfit.",
+            "<b>Contains:</b> milk. <b>May contain:</b> mustard, sulphites.",
+            "<b>Содержит:</b> молоко. <b>Возможно:</b> горчица, сульфиты."
+          ]
         },
         {
           "ad": "İncir Çiçeği Tatlısı",
@@ -4197,7 +4557,12 @@ window.KALIMERA_DATA = {
           "ad_ru": "Десерт «Инжирный цвет»",
           "desc": "Fırında yavaşça hazırlanan incir çiçeği tatlısı kadifemsi Baileys kreması ve çıtır badem krokanla zarif bir final sunar.",
           "desc_en": "Signature fig-blossom dessert with Baileys cream and almond brittle.",
-          "desc_ru": "Фирменный десерт с кремом Baileys и миндальной крокантной крошкой."
+          "desc_ru": "Фирменный десерт с кремом Baileys и миндальной крокантной крошкой.",
+          "al": [
+            "<b>İçerir:</b> süt, sert kabuklu yemiş (badem). <b>Olabilir:</b> sülfit. <b>Alkol:</b> Baileys likörü.",
+            "<b>Contains:</b> milk, tree nuts (almonds). <b>May contain:</b> sulphites. <b>Alcohol:</b> Baileys liqueur.",
+            "<b>Содержит:</b> молоко, орехи (миндаль). <b>Возможно:</b> сульфиты. <b>Алкоголь:</b> ликёр Baileys."
+          ]
         },
         {
           "ad": "Dondurmalı Fırın Şeftali Tatlısı",
@@ -4235,10 +4600,20 @@ window.KALIMERA_DATA = {
           "ad_ru": "Запечённый персик с мороженым",
           "desc": "Fırında karamelize olan şeftali dilimleri, vanilyalı dondurmanın serinliği ve hafif şurupla taçlanır.",
           "desc_en": "Oven-caramelised peach, vanilla ice cream and a light syrup.",
-          "desc_ru": "Карамелизованный в духовке персик, ванильное мороженое и лёгкий сироп."
+          "desc_ru": "Карамелизованный в духовке персик, ванильное мороженое и лёгкий сироп.",
+          "al": [
+            "<b>İçerir:</b> süt. <b>Olabilir:</b> gluten, yumurta, yer fıstığı, soya, sert kabuklu yemiş.",
+            "<b>Contains:</b> milk. <b>May contain:</b> gluten, egg, peanut, soya, tree nuts.",
+            "<b>Содержит:</b> молоко. <b>Возможно:</b> глютен, яйцо, арахис, соя, орехи."
+          ]
         }
       ],
       "signature": true
     }
-  }
+  },
+  "alerjen_not": [
+    "Alerjen bilgisi tariflerimize göre hazırlandı; \"olabilir\" yazanlar kullanılan ürüne ve hazırlığa bağlıdır. Bütün yemekler aynı mutfakta hazırlanır, alerjen bulaşması olabilir. Alerjiniz veya çölyak hastalığınız varsa rezervasyondan önce mutlaka Nurdan'a söyleyin.",
+    "Allergen information is based on our recipes; \"may contain\" depends on the products used and how the dish is prepared. Every dish is prepared in the same kitchen, so cross-contact is possible. If you have any allergy or coeliac disease, tell Nurdan before you book.",
+    "Аллергены указаны по рецептам; «возможно» зависит от используемых продуктов и приготовления. Все блюда готовятся на одной кухне, возможны следы аллергенов. При любой аллергии или целиакии сообщите Нурдан до бронирования."
+  ]
 };

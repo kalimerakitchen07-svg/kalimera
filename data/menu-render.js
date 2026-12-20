@@ -33,6 +33,7 @@ window.KalimeraMenu = (function () {
   function menuName(slug, name, l) { return (NAMES[l] && NAMES[l][slug]) || name; }
   function nameL(d, l) { return l === 'en' ? (d.ad_en || d.ad) : l === 'ru' ? (d.ad_ru || d.ad) : (d.ad_tr || d.ad); }
   function descL(d, l) { return l === 'en' ? (d.desc_en || '') : l === 'ru' ? (d.desc_ru || '') : (d.desc || ''); }
+  function alerjenL(d, l) { return d.al ? '<div style="font-size:10.5px;color:rgba(242,235,218,.85);margin-top:3px;line-height:1.4">' + d.al[{ tr: 0, en: 1, ru: 2 }[l]] + '</div>' : ''; }
   function tierL(k, l) { return TIER[l][k < 180 ? 0 : k < 400 ? 1 : 2]; }
 
   function sectionsOf(menu) {
@@ -44,11 +45,11 @@ window.KalimeraMenu = (function () {
   function splitSections(sections, l) {
     var flat = [];
     sections.forEach(function (s) { s.dishes.forEach(function (d) { flat.push({ d: d, bolum: s.bolum }); }); });
-    var wt = flat.map(function (f) { return 1 + (descL(f.d, l) ? 0.8 : 0); });
+    var wt = flat.map(function (f) { var n = f.d.al ? f.d.al[{ tr: 0, en: 1, ru: 2 }[l]].replace(/<[^>]*>/g, '').length : 0; return 1.6 + Math.ceil(descL(f.d, l).length / 88) * 0.68 + Math.ceil(n / 100) * 0.55; });
     var total = wt.reduce(function (a, b) { return a + b; }, 0);
     var acc = 0, cut = flat.length;
     // Sayfa 1 kapak başlığı daha büyük → hedef %47 (sayfa 1 biraz daha hafif)
-    for (var i = 0; i < flat.length; i++) { acc += wt[i]; if (acc >= total * 0.47) { cut = i + 1; break; } }
+    for (var i = 0; i < flat.length; i++) { acc += wt[i]; if (acc >= total * 0.44) { cut = i + 1; break; } }
     cut = Math.max(1, Math.min(flat.length - 1, cut));
     function build(items) {
       var out = [], cur = null;
@@ -63,16 +64,17 @@ window.KalimeraMenu = (function () {
   function dishHtml(d, l) {
     var desc = descL(d, l);
     return '<div style="margin:0 auto;max-width:560px;text-align:center">'
-      + '<div style="font-family:\'Cormorant Garamond\',Georgia,serif;font-size:22px;color:#F2EBDA;line-height:1.25">' + nameL(d, l) + '</div>'
-      + (desc ? '<div style="font-style:italic;font-size:12.5px;color:rgba(242,235,218,.62);margin-top:4px;line-height:1.5">' + desc + '</div>' : '')
-      + '<div style="font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:rgba(217,146,59,.8);margin-top:5px">' + tierL(d.kcal, l) + ' &middot; ' + d.kcal + ' kcal</div>'
+      + '<div style="font-family:\'Cormorant Garamond\',Georgia,serif;font-size:20px;color:#F2EBDA;line-height:1.2">' + nameL(d, l) + '</div>'
+      + (desc ? '<div style="font-style:italic;font-size:12px;color:rgba(242,235,218,.62);margin-top:2px;line-height:1.4">' + desc + '</div>' : '')
+      + alerjenL(d, l)
+      + '<div style="font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:rgba(217,146,59,.8);margin-top:3px">' + tierL(d.kcal, l) + ' &middot; ' + d.kcal + ' kcal</div>'
       + '</div>';
   }
   function sectionHtml(sec, l) {
     return '<div>'
-      + '<div style="text-align:center;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#D9923B;margin-bottom:14px">'
+      + '<div style="text-align:center;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#D9923B;margin-bottom:8px">'
       + ((BOLUM[sec.bolum] || {})[l] || sec.bolum) + (sec.cont ? ' <span style="opacity:.6">· ' + UI.cont[l] + '</span>' : '') + '</div>'
-      + '<div style="display:flex;flex-direction:column;gap:16px">' + sec.dishes.map(function (d) { return dishHtml(d, l); }).join('') + '</div>'
+      + '<div style="display:flex;flex-direction:column;gap:10px">' + sec.dishes.map(function (d) { return dishHtml(d, l); }).join('') + '</div>'
       + '</div>';
   }
   function ornament(color) { return '<div style="text-align:center;color:' + (color || '#D9923B') + ';font-size:13px;letter-spacing:.6em;margin:0 0 0 .6em">&#10022;</div>'; }
@@ -101,7 +103,7 @@ window.KalimeraMenu = (function () {
       + priceLine
       + '<div style="font-style:italic;font-size:11.5px;color:rgba(242,235,218,.55);margin-top:8px">' + UI.tagline[l] + '</div>'
       + '</div>'
-      + '<div style="flex:1;display:flex;flex-direction:column;justify-content:space-around;padding:22px 0 8px">'
+      + '<div style="flex:1;display:flex;flex-direction:column;justify-content:space-around;padding:12px 0 4px">'
       + parts[0].map(function (s) { return sectionHtml(s, l); }).join('')
       + '</div>'
       + '<div style="text-align:center;font-size:10px;letter-spacing:.3em;color:rgba(217,146,59,.6)">I</div>'
@@ -119,6 +121,7 @@ window.KalimeraMenu = (function () {
       + '<div style="text-align:center">'
       + '<div style="font-style:italic;font-size:11px;color:rgba(242,235,218,.5);max-width:440px;margin:0 auto 6px">' + UI.note[l] + '</div>'
       + '<div style="font-size:9px;color:rgba(242,235,218,.4);margin-bottom:12px">' + UI.calnote[l] + '</div>'
+      + '<div style="font-size:9.5px;color:rgba(242,235,218,.75);max-width:600px;margin:0 auto 10px;line-height:1.45">' + (((window.KALIMERA_DATA || {}).alerjen_not || [])[{ tr: 0, en: 1, ru: 2 }[l]] || '') + '</div>'
       + '<div style="width:56px;height:1px;background:rgba(217,146,59,.4);margin:0 auto 10px"></div>'
       + '<div style="font-size:10px;color:rgba(242,235,218,.6)">Şef Nurdan Değirmenci &middot; +90 539 743 07 81 &middot; kalimerakitchen.com</div>'
       + '<div style="font-size:10px;letter-spacing:.3em;color:rgba(217,146,59,.6);margin-top:8px">II</div>'

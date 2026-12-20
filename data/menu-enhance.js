@@ -3,9 +3,9 @@
 (function () {
   var TIER = { tr: ['Hafif', 'Dengeli', 'Zengin'], en: ['Light', 'Balanced', 'Rich'], ru: ['Лёгкое', 'Сбаланс.', 'Сытное'] };
   var NAMES = {
-    tr: { 'turkish-night': 'Türk Gecesi', 'mediterranean-night': 'Akdeniz Gecesi', 'bbq-menu': 'Mangal Menü', 'chicken-bbq': 'Tavuk Mangal', 'fish-bbq': 'Balık Mangal', 'breakfast': 'Türk Kahvaltısı' },
-    en: { 'turkish-night': 'Turkish Night', 'mediterranean-night': 'Mediterranean Night', 'bbq-menu': 'BBQ Menu', 'chicken-bbq': 'Chicken BBQ', 'fish-bbq': 'Fish BBQ', 'breakfast': 'Turkish Breakfast' },
-    ru: { 'turkish-night': 'Турецкий вечер', 'mediterranean-night': 'Средиземноморский вечер', 'bbq-menu': 'Барбекю', 'chicken-bbq': 'Курица гриль', 'fish-bbq': 'Рыба гриль', 'breakfast': 'Турецкий завтрак' }
+    tr: { 'turkish-night': 'Türk Gecesi', 'mediterranean-night': 'Akdeniz Gecesi', 'bbq-menu': 'Mangal Menü', 'chicken-bbq': 'Tavuk Mangal', 'fish-bbq': 'Balık Mangal', 'breakfast': 'Türk Kahvaltısı', 'chefs-table': 'Şefin Sofrası' },
+    en: { 'turkish-night': 'Turkish Night', 'mediterranean-night': 'Mediterranean Night', 'bbq-menu': 'BBQ Menu', 'chicken-bbq': 'Chicken BBQ', 'fish-bbq': 'Fish BBQ', 'breakfast': 'Turkish Breakfast', 'chefs-table': 'Chef\'s Table' },
+    ru: { 'turkish-night': 'Турецкий вечер', 'mediterranean-night': 'Средиземноморский вечер', 'bbq-menu': 'Барбекю', 'chicken-bbq': 'Курица гриль', 'fish-bbq': 'Рыба гриль', 'breakfast': 'Турецкий завтрак', 'chefs-table': 'Стол шефа' }
   };
   var ASK = { tr: 'Bu Menüyü Sor', en: 'Ask About This Menu', ru: 'Спросить об этом меню' };
   var CAL_NOTE = { tr: 'kişi başı yaklaşık', en: 'approx. per person', ru: 'прибл. на человека' };
@@ -16,7 +16,7 @@
       ru: 'Здравствуйте, Kalimera Kitchen — вопрос по меню ' + n + '. Свободны ли даты для моей группы?'
     })[l];
   }
-  function lang() { try { var l = localStorage.getItem('kkLang'); return (l && TIER[l]) ? l : 'tr'; } catch (e) { return 'tr'; } }
+  function lang() { try { var l = document.documentElement.lang; return (l && TIER[l]) ? l : 'tr'; } catch (e) { return 'tr'; } }
   function tierOf(k) { return k < 180 ? 0 : k < 400 ? 1 : 2; }
   function norm(s) { return (s || '').toLowerCase().replace(/[\s.,·’'"-]+/g, '').trim(); }
   var SLUG, MENU;
